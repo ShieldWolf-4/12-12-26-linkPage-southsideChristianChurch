@@ -12,18 +12,8 @@
 }
 
 :root {
-	--bg: #060608;
-	--bg2: #0d0d12;
-	--bg3: #12121a;
-	--border: rgba(255, 255, 255, 0.06);
-	--text: #d4cfc8;
-	--text-dim: #6b6870;
+	color-scheme: light dark;
 	--amber: #f5c97a;
-	--amber-dim: #a8823a;
-	--amber-glow: rgba(245, 201, 122, 0.15);
-	--lavender: #b8a8d4;
-	--warm: #f0e8d8;
-	--radius: 4px;
 }
 
 .particles {
@@ -32,11 +22,12 @@
 	pointer-events: none;
 	overflow: hidden;
 	height: 100%;
+	z-index: 0;
 }
 .particle {
 	position: absolute;
-	width: 4px;
-	height: 4px;
+	width: 7px;
+	height: 7px;
 	background: var(--amber);
 	border-radius: 50%;
 	opacity: 0;
@@ -68,9 +59,15 @@
 
 
 .links-wrapper {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
+	position: relative;
+	z-index: 1;
+	padding-left: 30px;
+	padding-right: 30px;
+	padding-top: 45px;
+	padding-bottom: 45px;
+	border-radius: 20px;
+	border: 1px solid #2c2c2c;
+	background: light-dark(#ffffff, #000000);
 }
 
 .profile-image {

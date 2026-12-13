@@ -52,9 +52,9 @@ for (let i = 0; i < 30; i++) {
     {/* alt="" marks the avatar as decorative: the name right below already identifies the person. */}
 
     <picture>
-      <source srcset={avatarDarkMode} media="(prefers-color-scheme: dark)" />
-      <source srcset={avatarLightMode} media="(prefers-color-scheme: light)" />
-      <img src={avatarLightMode} alt="" />
+      <source srcset={avatarDarkMode} media="(prefers-color-scheme: dark)" class="profile-image"/>
+      <source srcset={avatarLightMode} media="(prefers-color-scheme: light)" class="profile-image"/>
+      <img src={avatarLightMode} alt="" class="profile-image"/>
     </picture>
     <h1 class="mt-4 text-xl font-semibold">{profile.name}</h1>
     <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.bio}</p>
@@ -68,9 +68,9 @@ for (let i = 0; i < 30; i++) {
       marks it as decorative: the label next to it already names the link.
     */}
 
-    <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.header1}</p>
+    <p class="mt-3 space-y-3 text-sm text-neutral-500 dark:text-neutral-400">{profile.header1}</p>
 
-    <ul class="mt-8 space-y-3">
+    <ul class="mt-3 space-y-3">
       {profile.links1.map((link) => (
         <li>
           <a href={link.href} class="link">
@@ -81,9 +81,9 @@ for (let i = 0; i < 30; i++) {
       ))}
     </ul>
 
-    <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.header2}</p>
+    <p class="mt-3 space-y-3 text-sm text-neutral-500 dark:text-neutral-400">{profile.header2}</p>
 
-        <ul class="mt-8 space-y-3">
+        <ul class="mt-3 space-y-3">
       {profile.links2.map((link) => (
         <li>
           <a href={link.href} class="link">
