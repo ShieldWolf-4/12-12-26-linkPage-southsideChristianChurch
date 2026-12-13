@@ -1,7 +1,8 @@
 {
   "name": "Southside Christian Church",
   "bio": "All for Jesus",
-  "avatar": "/images/avatar/avatar.webp",
+  "avatarDarkMode": "/images/avatar/avatar.webp",
+  "avatarLightMode": "/images/avatar/avatar.webp",
   "header1": "Welcome to Southside!",
   "links1": [
     {

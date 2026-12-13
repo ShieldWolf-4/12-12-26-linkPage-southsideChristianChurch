@@ -36,13 +36,13 @@ export default config({
         }),
         avatarDarkMode: fields.image({
           label: 'Avatar (Dark Mode)',
-          description: 'Optional. A placeholder image is shown when this is empty. (Dark Mode)',
+          description: 'Optional. A placeholder image is shown when this is empty. (For Dark Mode, best for a light image against a dark background.)',
           directory: 'public/images/avatar',
           publicPath: '/images/avatar/',
         }),
-        avatar: fields.image({
+        avatarLightMode: fields.image({
           label: 'Avatar (Light Mode)',
-          description: 'Optional. A placeholder image is shown when this is empty. (Light Mode)',
+          description: 'Optional. A placeholder image is shown when this is empty. (For Light Mode, best for a dark image against a light background.)',
           directory: 'public/images/avatar',
           publicPath: '/images/avatar/',
         }),
