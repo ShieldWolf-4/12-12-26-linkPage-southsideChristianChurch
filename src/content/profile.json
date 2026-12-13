@@ -1,26 +1,26 @@
 {
-  "name": "Your Name Here",
-  "bio": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque libero perferendis, laudantium saepe id neque praesentium quae dignissimos ex provident aut assumenda ratione nemo dicta ullam, dolores voluptate laborum explicabo.",
+  "name": "Southside Christian Church",
+  "bio": "All for Jesus",
   "links": [
     {
       "label": "Website",
       "href": "#",
-      "icon": "/images/icons/website.svg"
+      "icon": "/images/icons/links/0/icon.svg"
     },
     {
       "label": "Social",
       "href": "#",
-      "icon": "/images/icons/social.svg"
+      "icon": "/images/icons/links/1/icon.svg"
     },
     {
       "label": "GitHub",
       "href": "#",
-      "icon": "/images/icons/github.svg"
+      "icon": "/images/icons/links/2/icon.svg"
     },
     {
       "label": "Contact",
       "href": "mailto:you@example.com",
-      "icon": "/images/icons/contact.svg"
+      "icon": "/images/icons/links/3/icon.svg"
     }
   ]
 }
