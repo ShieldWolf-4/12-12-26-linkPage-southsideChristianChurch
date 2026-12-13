@@ -11,6 +11,13 @@
   }
 }
 
+@layer base {
+    h1 {
+        font-family: var(--font-poppins);
+        font-weight: 500;
+    }
+}
+
 :root {
 	color-scheme: light dark;
 	--amber: #f5c97a;

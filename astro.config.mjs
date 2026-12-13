@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import react from '@astrojs/react';
 import keystatic from '@keystatic/astro';
 import cloudflare from '@astrojs/cloudflare';
@@ -35,4 +35,13 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  fonts: [
+    {
+        provider: fontProviders.fontshare(),
+        name: 'Poppins',
+        cssVariable: '--font-poppins',
+        weights: ['400'],
+        fallbacks: ['system-ui', 'sans-serif'],
+    },
+  ],
 });
