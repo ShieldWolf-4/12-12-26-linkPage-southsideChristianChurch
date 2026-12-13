@@ -57,3 +57,13 @@ The link buttons include visible keyboard focus styles. The avatar uses an empty
 - [Tailwind CSS documentation](https://tailwindcss.com/docs)
 - [Hover, focus, and other states](https://tailwindcss.com/docs/hover-focus-and-other-states)
 - [Dark mode](https://tailwindcss.com/docs/dark-mode)
+
+## Credits
+
+### Fonts
+- [Poppins](https://fontshare.com/fonts/poppins)
+
+### Code
+The particle function has been adapted from user Jerome Rassweiler (https://codepen.io/jerora98)
+
+- [Original CodePen Example](https://codepen.io/jerora98/pen/zxoBxWg?editors=0100)
