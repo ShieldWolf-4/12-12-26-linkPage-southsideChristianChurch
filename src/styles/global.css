@@ -28,7 +28,7 @@
 	position: absolute;
 	width: 7px;
 	height: 7px;
-	background: var(--amber);
+	background: light-dark(#000, var(--amber));
 	border-radius: 50%;
 	opacity: 0;
 	animation: float-particle linear infinite;
@@ -66,8 +66,9 @@
 	padding-top: 45px;
 	padding-bottom: 45px;
 	border-radius: 20px;
-	border: 1px solid #2c2c2c;
+	border: 1px solid light-dark(#c4c4c4, #2c2c2c);
 	background: light-dark(#ffffff, #000000);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, .15), 0 3px 6px rgba(0, 0, 0, .1);
 }
 
 .profile-image {
