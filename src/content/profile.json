@@ -2,22 +2,54 @@
   "name": "Southside Christian Church",
   "bio": "All for Jesus",
   "avatar": "/images/avatar/avatar.webp",
+  "header1": "Welcome to Southside!",
   "links1": [
     {
       "label": "I want to know more about Jesus.",
-      "href": "#"
+      "href": "https://www.southsidespokane.org/jesus-card"
     },
     {
       "label": "Find us on the web",
-      "href": "#"
+      "href": "https://www.southsidespokane.org/"
     },
     {
       "label": "Give",
-      "href": "#"
+      "href": "https://www.southsidespokane.org/give"
     },
     {
       "label": "Download The Deep Dive podcast",
-      "href": "#"
+      "href": "https://thedeepdivewithcollinskipper.buzzsprout.com/"
+    }
+  ],
+  "header2": "Sign Ups:",
+  "links2": [
+    {
+      "label": "Being Family Seminar",
+      "href": "https://southsidewa.fellowshiponego.com/external/form/29debc90-2b58-44f2-835a-456dd25166ca"
+    },
+    {
+      "label": "Welcome Lunch Sign-Up",
+      "href": "https://southsidewa.fellowshiponego.com/external/form/500781f1-83b4-4773-96c2-e6719d7634eb"
+    },
+    {
+      "label": "Spokane Complex Fires - Southside Christian Church",
+      "href": "https://www.southsidespokane.org/spokane-fire-response"
+    },
+    {
+      "label": "Southside Food Pantry Volunteer",
+      "href": "https://www.signupgenius.com/go/20f0449afaa23a1fa7-southside#/"
+    },
+    {
+      "label": "Foundations Class",
+      "href": "https://southsidewa.fellowshiponego.com/external/form/70dfdb7a-ca6d-4bf9-ab57-fc0e12d941de"
+    },
+    {
+      "label": "Serve in Children's Ministry",
+      "href": "https://southsidewa.fellowshiponego.com/external/form/30b37c9b-770b-4039-8b67-f10f92bfcf97"
+    },
+    {
+      "label": "Contact Form",
+      "href": "https://www.southsidespokane.org/contact-us"
     }
   ]
 }
