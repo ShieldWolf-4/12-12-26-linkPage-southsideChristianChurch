@@ -34,8 +34,8 @@
 }
 .particle {
 	position: absolute;
-	width: 2px;
-	height: 2px;
+	width: 4px;
+	height: 4px;
 	background: var(--amber);
 	border-radius: 50%;
 	opacity: 0;
@@ -57,4 +57,22 @@
 		opacity: 0;
 		transform: translateY(-200px) scale(0.5);
 	}
+}
+
+
+
+
+
+
+
+
+.links-wrapper {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.profile-image {
+  margin: auto;
+  max-width: 75px;
 }
