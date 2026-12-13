@@ -40,7 +40,11 @@ export default config({
           directory: 'public/images/avatar',
           publicPath: '/images/avatar/',
         }),
-        links: fields.array(
+        header1: fields.text({
+          label: 'Welcome Header',
+          multiline: true,
+        }),
+        links1: fields.array(
           fields.object({
             label: fields.text({
               label: 'Label',
@@ -59,7 +63,34 @@ export default config({
             }),
           }),
           {
-            label: 'Links',
+            label: 'Welcome to Southside!',
+            itemLabel: (props) => props.fields.label.value || 'New link',
+          },
+        ),
+        header2: fields.text({
+          label: 'Sign-Ups Header',
+          multiline: true,
+        }),
+        links2: fields.array(
+          fields.object({
+            label: fields.text({
+              label: 'Label',
+              validation: { length: { min: 1 } },
+            }),
+            href: fields.text({
+              label: 'URL',
+              description: 'A full URL (https://…) or mailto:you@example.com',
+              validation: { length: { min: 1 } },
+            }),
+            icon: fields.image({
+              label: 'Icon',
+              description: 'Optional. Shown to the left of the label. A square image (SVG or PNG) works best.',
+              directory: 'public/images/icons',
+              publicPath: '/images/icons/',
+            }),
+          }),
+          {
+            label: 'Sign Ups:',
             itemLabel: (props) => props.fields.label.value || 'New link',
           },
         ),

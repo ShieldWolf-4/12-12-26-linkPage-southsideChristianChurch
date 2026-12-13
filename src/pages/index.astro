@@ -60,8 +60,24 @@ for (let i = 0; i < 30; i++) {
       The icon is optional and only rendered when one was uploaded. Its alt=""
       marks it as decorative: the label next to it already names the link.
     */}
+
+    <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.header1}</p>
+
     <ul class="mt-8 space-y-3">
-      {profile.links.map((link) => (
+      {profile.links1.map((link) => (
+        <li>
+          <a href={link.href} class="link">
+            {link.icon && <img src={link.icon} alt="" class="link-icon" />}
+            <span>{link.label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.header2}</p>
+
+        <ul class="mt-8 space-y-3">
+      {profile.links2.map((link) => (
         <li>
           <a href={link.href} class="link">
             {link.icon && <img src={link.icon} alt="" class="link-icon" />}
