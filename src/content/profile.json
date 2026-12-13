@@ -1,26 +1,23 @@
 {
-  "name": "Your Name Here",
-  "bio": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque libero perferendis, laudantium saepe id neque praesentium quae dignissimos ex provident aut assumenda ratione nemo dicta ullam, dolores voluptate laborum explicabo.",
+  "name": "Southside Christian Church",
+  "bio": "All for Jesus",
+  "avatar": "/images/avatar/avatar.webp",
   "links": [
     {
-      "label": "Website",
-      "href": "#",
-      "icon": "/images/icons/website.svg"
+      "label": "I want to know more about Jesus.",
+      "href": "#"
     },
     {
-      "label": "Social",
-      "href": "#",
-      "icon": "/images/icons/social.svg"
+      "label": "Find us on the web",
+      "href": "#"
     },
     {
-      "label": "GitHub",
-      "href": "#",
-      "icon": "/images/icons/github.svg"
+      "label": "Give",
+      "href": "#"
     },
     {
-      "label": "Contact",
-      "href": "mailto:you@example.com",
-      "icon": "/images/icons/contact.svg"
+      "label": "Download The Deep Dive podcast",
+      "href": "#"
     }
   ]
 }
