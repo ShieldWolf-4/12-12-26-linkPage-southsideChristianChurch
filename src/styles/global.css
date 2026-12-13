@@ -27,10 +27,11 @@
 }
 
 .particles {
-	position: absolute;
+	position: fixed;
 	inset: 0;
 	pointer-events: none;
 	overflow: hidden;
+	height: 100%;
 }
 .particle {
 	position: absolute;

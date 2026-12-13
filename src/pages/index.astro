@@ -18,7 +18,9 @@ const profile = await reader.singletons.profile.readOrThrow();
 
 // The avatar is optional in the admin. Keystatic stores an uploaded image as a
 // public path like /images/avatar/me.jpg; when none is set, use a placeholder.
-const avatar = profile.avatar ?? 'https://assets.codepen.io/16425/image-placeholder.png';
+const avatarDarkMode = profile.avatarDarkMode ?? 'https://assets.codepen.io/16425/image-placeholder.png';
+const avatarLightMode = profile.avatar ?? 'https://assets.codepen.io/16425/image-placeholder.png';
+
 ---
 
 {/* Layout provides <html>, <head> and the styled <body>; the <title> is passed as a prop. */}
@@ -48,7 +50,12 @@ for (let i = 0; i < 30; i++) {
 <div class="links-wrapper">
 
     {/* alt="" marks the avatar as decorative: the name right below already identifies the person. */}
-    <img src={avatar} alt="" class="profile-image" />
+
+    <picture>
+      <source srcset={avatarDarkMode} media="(prefers-color-scheme: dark)" />
+      <source srcset={avatarLightMode} media="(prefers-color-scheme: light)" />
+      <img src={avatarLightMode} alt="" />
+    </picture>
     <h1 class="mt-4 text-xl font-semibold">{profile.name}</h1>
     <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.bio}</p>
 

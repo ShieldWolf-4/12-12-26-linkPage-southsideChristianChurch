@@ -34,9 +34,15 @@ export default config({
           label: 'Bio',
           multiline: true,
         }),
+        avatarDarkMode: fields.image({
+          label: 'Avatar (Dark Mode)',
+          description: 'Optional. A placeholder image is shown when this is empty. (Dark Mode)',
+          directory: 'public/images/avatar',
+          publicPath: '/images/avatar/',
+        }),
         avatar: fields.image({
-          label: 'Avatar',
-          description: 'Optional. A placeholder image is shown when this is empty.',
+          label: 'Avatar (Light Mode)',
+          description: 'Optional. A placeholder image is shown when this is empty. (Light Mode)',
           directory: 'public/images/avatar',
           publicPath: '/images/avatar/',
         }),
