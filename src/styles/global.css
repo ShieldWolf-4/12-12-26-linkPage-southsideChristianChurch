@@ -10,3 +10,51 @@
     @apply size-5 shrink-0 object-contain;
   }
 }
+
+:root {
+	--bg: #060608;
+	--bg2: #0d0d12;
+	--bg3: #12121a;
+	--border: rgba(255, 255, 255, 0.06);
+	--text: #d4cfc8;
+	--text-dim: #6b6870;
+	--amber: #f5c97a;
+	--amber-dim: #a8823a;
+	--amber-glow: rgba(245, 201, 122, 0.15);
+	--lavender: #b8a8d4;
+	--warm: #f0e8d8;
+	--radius: 4px;
+}
+
+.particles {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	overflow: hidden;
+}
+.particle {
+	position: absolute;
+	width: 2px;
+	height: 2px;
+	background: var(--amber);
+	border-radius: 50%;
+	opacity: 0;
+	animation: float-particle linear infinite;
+}
+@keyframes float-particle {
+	0% {
+		opacity: 0;
+		transform: translateY(0) scale(0);
+	}
+	10% {
+		opacity: 0.6;
+		transform: translateY(-10px) scale(1);
+	}
+	90% {
+		opacity: 0.3;
+	}
+	100% {
+		opacity: 0;
+		transform: translateY(-200px) scale(0.5);
+	}
+}

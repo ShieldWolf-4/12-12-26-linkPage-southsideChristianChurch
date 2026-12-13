@@ -24,7 +24,29 @@ const avatar = profile.avatar ?? 'https://assets.codepen.io/16425/image-placehol
 {/* Layout provides <html>, <head> and the styled <body>; the <title> is passed as a prop. */}
 <Layout title={`${profile.name} — Links`}>
   {/* A single narrow, centred column that works on phones and wide screens alike. */}
-  <main class="mx-auto max-w-md px-6 py-16 text-center">
+  <main class="mx-auto max-w-md px-6 py-16 text-center hero">
+
+      <div class="particles" id="particles"></div>
+
+        <script>
+
+            const container = document.getElementById("particles");
+for (let i = 0; i < 30; i++) {
+	const p = document.createElement("div");
+	p.className = "particle";
+	p.style.cssText = `left:${Math.random() * 100}%;top:${
+		60 + Math.random() * 40
+	}%;animation-duration:${4 + Math.random() * 8}s;animation-delay:${
+		Math.random() * 6
+	}s;opacity:0;`;
+	container.appendChild(p);
+}
+
+        </script>
+
+
+
+
     {/* alt="" marks the avatar as decorative: the name right below already identifies the person. */}
     <img src={avatar} alt="" class="mx-auto size-full" />
     <h1 class="mt-4 text-xl font-semibold">{profile.name}</h1>
@@ -48,5 +70,6 @@ const avatar = profile.avatar ?? 'https://assets.codepen.io/16425/image-placehol
         </li>
       ))}
     </ul>
+
   </main>
 </Layout>
